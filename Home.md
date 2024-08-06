@@ -1,5 +1,5 @@
 # 시스템 설계
-## 목차
+## 카테고리
 - [C#](#C#)
 - [OpenCV](#opencv)
 - [XY Stage](#xy-stage)
@@ -7,6 +7,7 @@
 ### C#
 
 ### OpenCV
+#### 목차
 - [카메라, 이미지 출력 예제 코드](https://github.com/JhiWhoonKang/TUK_System_Design/tree/main/OpenCV/%EC%B9%B4%EB%A9%94%EB%9D%BC%2C%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%B6%9C%EB%A0%A5)
 - [채널분리 예제 코드](https://github.com/JhiWhoonKang/TUK_System_Design/tree/main/OpenCV/%EC%B9%B4%EB%A9%94%EB%9D%BC%2C%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%B6%9C%EB%A0%A5/OpenCV4-System-Design)
 - [히스토그램 예제 코드](https://github.com/JhiWhoonKang/TUK_System_Design/tree/main/OpenCV/%ED%9E%88%EC%8A%A4%ED%86%A0%EA%B7%B8%EB%9E%A8%20%EC%BD%94%EB%93%9C)
