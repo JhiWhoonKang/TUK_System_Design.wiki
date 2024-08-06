@@ -1,10 +1,10 @@
 # 시스템 설계
 ## 카테고리
-- [C#](#C#)
+- [C#](#Csharp)
 - [OpenCV](#opencv)
 - [XY Stage](#xy-stage)
 - [TermProject](#termproject)
-### C#
+### CSharp
 
 ### OpenCV
 #### 목차
